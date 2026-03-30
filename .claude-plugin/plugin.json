@@ -1,0 +1,8 @@
+{
+  "name": "cly",
+  "description": "Claude Code plugin for Edict-style multi-agent collaboration and technical solution output",
+  "version": "0.1.0",
+  "author": {
+    "name": "meng"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cly-plugin",
+  "owner": {
+    "name": "meng"
+  },
+  "description": "Claude Code plugin marketplace for CLY multi-agent workflows",
+  "plugins": [
+    {
+      "name": "cly",
+      "source": "./",
+      "description": "Edict-style command set and agent roster for Claude Code"
+    }
+  ]
+}
